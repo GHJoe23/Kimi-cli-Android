@@ -26,9 +26,17 @@ termux-setup-storage
 
 Now, navigate to your shared documents and create a dedicated workspace:
 
-cd storage/shared/Documents  
-mkdir kimi-cli  
+```bash
+cd storage/shared/Documents
+```
+
+```bash 
+mkdir kimi-cli
+```
+
+```bash  
 cd kimi-cli
+```
 
 **Pro Tip**: Use apps like **Autosync** to synchronize this kimi-cli folder with your Google Drive or other cloud services to keep your code safe.
 
@@ -36,31 +44,41 @@ cd kimi-cli
 
 Ensure your local package index and installed packages are up to date:
 
+```bash 
 apt update && apt upgrade \-y
+```
 
 ### **3\. Install Required Dependencies**
 
 Install the necessary system packages required for Python, Rust, and image processing:
 
+```bash
 pkg install \-y python libxslt rust libjpeg-turbo
+```
 
 ### **4\. Install Kimi-CLI**
 
 Now, install the Kimi CLI via pip. Note that on some devices (like the Samsung A54), the compilation of certain dependencies might take up to **30 minutes**.
 
+```bash
 pip install kimi-cli
+```
 
 ## **The "All-in-One" Command**
 
 For those who want to run everything in a single step (Vollautomatisch):
 
+```bash
 apt update && apt upgrade \-y && pkg install \-y python libxslt rust libjpeg-turbo && pip install kimi-cli
+```
 
 ## **Usage**
 
 Once the installation is complete, you can launch Kimi directly from the terminal:
 
+```bash
 kimi
+```
 
 Simply follow the on-screen instructions to connect your account and start coding\!
 
@@ -70,6 +88,3 @@ To enhance your experience, I highly recommend installing **oh-my-kimi** as an o
 
 [https://github.com/Goblin1024/oh-my-kimi](https://github.com/Goblin1024/oh-my-kimi)
 
-## **Author's Note**
-
-When importing data or creating scripts, always ensure your logic accounts for **header rows** to maintain data integrity during the coding process.
