@@ -16,7 +16,9 @@ This guide provides a step-by-step walkthrough for running **Kimi Code CLI** suc
 
 Open the Termux terminal and execute the following command:
 
+```bash
 termux-setup-storage
+```
 
 * A popup will appear asking for storage permissions. **Allow** it.  
 * Run the command again if necessary to ensure the symlinks are created.  
