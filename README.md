@@ -82,9 +82,4 @@ kimi
 
 Simply follow the on-screen instructions to connect your account and start coding\!
 
-## **Recommended Orchestrator**
-
-To enhance your experience, I highly recommend installing **oh-my-kimi** as an orchestrator:
-
-[https://github.com/Goblin1024/oh-my-kimi](https://github.com/Goblin1024/oh-my-kimi)
 
